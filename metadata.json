@@ -1,0 +1,6 @@
+{
+  "name": "Sonora DSP",
+  "description": "Estación de ingeniería de audio para limpieza adaptativa de ruido, preservación de transitorios vocales, ecualización correctiva, compresión dinámica y normalización profesional LUFS.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
